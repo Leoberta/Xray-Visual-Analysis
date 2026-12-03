@@ -2,7 +2,5 @@
 *.pyc
 .pytest_cache
 __pycache__
-Test Data
 visual_streamlit.py
-visual.py
 GRAF_TIPS_Anallysis26.ipynb
